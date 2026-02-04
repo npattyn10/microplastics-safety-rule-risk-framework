@@ -5,7 +5,9 @@ examined in my master's thesis on the regulation of environmental health risks
 from microplastics.
 
 The model implements a probabilistic safety-rule approach under uncertainty,
-following the environmental economics literature.
+following the environmental economics literature. 
+The implementation is located in the `repo/` directory.
+
 
 ## Repository structure
 - `model.py`  
